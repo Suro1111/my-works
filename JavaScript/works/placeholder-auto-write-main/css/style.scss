@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.block {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  input {
+    padding: 20px;
+    width: 50%;
+    border-radius: 25px;
+    outline: 5px solid #7c7c7caf;
+    border: 2px solid black;
+    box-shadow: 0 5px 10px #0006;
+    outline-offset: 30px;
+    font: bold 1em sans-serif;
+    cursor: pointer;
+    &::placeholder {
+      color: inherit;
+      font: bold 18px cursive;
+      text-align: center;
+    }
+  }
+}

@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  outline: none;
+}
+
+.container {
+  max-width: 1440px;
+  margin: auto;
+}
+
+#formSection form {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  max-width: 800px;
+  width: 100%;
+  margin: auto;
+  padding: 20px;
+  gap: 10px;
+  background: #f3b01b;
+}
+#formSection form input {
+  width: 80%;
+  padding: 10px 20px;
+  border-radius: 15px;
+  font: 1em sans-serif;
+  -webkit-text-stroke: 0.2px #ffffff;
+  text-shadow: 0 1.5px 2px #000000;
+  letter-spacing: 1.5px;
+  border: 0;
+}
+#formSection form input::-moz-placeholder {
+  font: 500 17px cursive;
+}
+#formSection form input::placeholder {
+  font: 500 17px cursive;
+}
+#formSection form button {
+  cursor: pointer;
+  border: 0;
+  padding: 10px;
+  border-radius: 15px;
+  background: #d8e5c5;
+  transition: 0.5s;
+  -webkit-text-stroke: 0.2px #000;
+  text-shadow: 0 1.5px 2px #fff;
+  letter-spacing: 1.5px;
+}
+#formSection form button:hover {
+  background: #000;
+  color: #fff;
+}
+#formSection .blockTodos #todos {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
+  width: 100%;
+  margin: auto;
+  padding: 0;
+  gap: 10px;
+  background: rgba(237, 232, 232, 0.7098039216);
+}
+#formSection .blockTodos #todos .todoBox {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+  max-width: unset;
+  width: 100%;
+  margin: unset;
+  padding: 10px;
+  gap: 0;
+  box-shadow: inset 0 0 5px #808080;
+}
+#formSection .blockTodos #todos .todoBox .id {
+  font-size: 14px;
+  -webkit-text-stroke: 0.2px #fff;
+}
+#formSection .blockTodos #todos .todoBox .input {
+  padding: 10px;
+  width: 100%;
+  font-size: 20px;
+  background: transparent;
+  border: 0;
+}
+#formSection .blockTodos #todos .todoBox .box {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  max-width: unset;
+  width: unset;
+  margin: unset;
+  padding: 5px 10px;
+  gap: 10px;
+  background: #eeeded;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #6c33a2;
+}
+#formSection .blockTodos #todos .todoBox .box .checkbox {
+  cursor: pointer;
+  accent-color: #008000;
+  width: 20px;
+  height: 20px;
+}
+#formSection .blockTodos #todos .todoBox .box .x {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  align-items: center;
+  max-width: unset;
+  width: 22px;
+  margin: unset;
+  padding: 0 0 2px 0;
+  gap: 0;
+  height: 22px;
+  background: red;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.5s;
+  border-radius: 5px;
+}
+#formSection .blockTodos #todos .todoBox .box .x:hover {
+  background: #040404;
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+
+.block {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.block input {
+  padding: 20px;
+  width: 50%;
+  border-radius: 25px;
+  outline: 5px solid rgba(124, 124, 124, 0.6862745098);
+  border: 2px solid black;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4);
+  outline-offset: 30px;
+  font: bold 1em sans-serif;
+  cursor: pointer;
+}
+.block input::-moz-placeholder {
+  color: inherit;
+  font: bold 18px cursive;
+  text-align: center;
+}
+.block input::placeholder {
+  color: inherit;
+  font: bold 18px cursive;
+  text-align: center;
+}/*# sourceMappingURL=style.css.map */

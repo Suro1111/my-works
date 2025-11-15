@@ -1,0 +1,79 @@
+@import "../global/global.scss";
+
+#formSection {
+  form {
+    @include flex(row, center, center, 800px, 100%, auto, 20px, 10px);
+    background: #f3b01b;
+    input {
+      width: 80%;
+      padding: 10px 20px;
+      border-radius: 15px;
+      font: 1em sans-serif;
+      -webkit-text-stroke: 0.2px #ffffff;
+      text-shadow: 0 1.5px 2px #000000;
+      letter-spacing: 1.5px;
+      border: 0;
+      &::placeholder {
+        font: 500 17px cursive;
+      }
+    }
+    button {
+      cursor: pointer;
+      border: 0;
+      padding: 10px;
+      border-radius: 15px;
+      background: #d8e5c5;
+      transition: 0.5s;
+      -webkit-text-stroke: 0.2px #000;
+      text-shadow: 0 1.5px 2px #fff;
+      letter-spacing: 1.5px;
+      &:hover {
+        background: #000;
+        color: #fff;
+      }
+    }
+  }
+  .blockTodos #todos {
+    @include flex(column, center, center, 800px, 100%, auto, 0, 10px);
+    background: #ede8e8b5;
+    .todoBox {
+      @include flex(row, space-between, center, unset, 100%, unset, 10px, 0);
+      box-shadow: inset 0 0 5px #808080;
+      .id {
+        font-size: 14px;
+        -webkit-text-stroke: 0.2px #fff;
+      }
+      .input {
+        padding: 10px;
+        width: 100%;
+        font-size: 20px;
+        background: transparent;
+        border: 0;
+      }
+      .box {
+        @include flex(row, center, center, unset, unset, unset, 5px 10px, 10px);
+        background: #eeeded;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px #6c33a2;
+        .checkbox {
+          cursor: pointer;
+          accent-color: #008000;
+          width: 20px;
+          height: 20px;
+        }
+        .x {
+          @include flex(row, center, center, unset, 22px, unset, 0 0 2px 0, 0);
+          height: 22px;
+          background: red;
+          color: #fff;
+          cursor: pointer;
+          transition: 0.5s;
+          border-radius: 5px;
+          &:hover {
+            background: #040404;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+  outline: none;
+}
+
+.container {
+  max-width: 1440px;
+  margin: auto;
+}
+
+@mixin flex($direction, $justify, $align, $mW, $w, $m, $p, $gap) {
+  display: flex;
+  justify-content: $justify;
+  flex-direction: $direction;
+  align-items: $align;
+  max-width: $mW;
+  width: $w;
+  margin: $m;
+  padding: $p;
+  gap: $gap;
+}
